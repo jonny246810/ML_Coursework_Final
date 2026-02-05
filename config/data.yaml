@@ -1,0 +1,24 @@
+train_file: CW1_train.csv
+test_file: CW1_test.csv
+submission_file: CW1_submission_K23175995.csv
+model_file: trained_model.pkl
+best_model_log: best_model.txt
+data_dir: data
+
+feature_engineering:
+  thresholds:
+    depth_high: 61.7
+  indices:
+    depth: 1
+    table: 2
+    a1: 7
+    a3: 9
+    a4: 10
+    b1: 12
+    b3: 14
+
+clustering:
+  n_clusters: 5
+  enabled: false
+
+cv_folds: 7

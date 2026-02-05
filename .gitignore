@@ -1,0 +1,15 @@
+
+venv/
+__pycache__/
+*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+*.egg
+hyperamater_tune.py
+
+.DS_Store
