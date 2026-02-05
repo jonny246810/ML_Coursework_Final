@@ -23,16 +23,16 @@ xgboost:
   random_state: 123
 
 catboost:
-  iterations: 250
-  learning_rate: 0.05
+  iterations: 2500 
+  learning_rate: 0.005 
   depth: 4
-  l2_leaf_reg: 3
-  border_count: 128
-  bagging_temperature: 1.0
-  random_state: 123
+  l2_leaf_reg: 7
+  border_count: 64
+  bagging_temperature: 1
+  random_state: 5
 
 knn:
-  n_neighbors: 10
+  n_neighbors: 5
 
 gradient_boosting:
   n_estimators: 500

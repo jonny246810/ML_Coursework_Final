@@ -62,11 +62,18 @@ def make_stacking(config):
     ]
     
     stack_conf = config["stacking"]
-    meta_model = ElasticNet(
-        alpha=stack_conf["meta_model"]["alpha"],
-        l1_ratio=stack_conf["meta_model"]["l1_ratio"],
+    
+    # Option 1: Use CatBoost as meta
+    meta_model = CatBoostRegressor(
+        iterations=100,  # Keep it small to avoid overfitting
+        learning_rate=0.05,
+        depth=3,  # Shallow
+        verbose=0,
         random_state=stack_conf["meta_model"]["random_state"]
     )
+    
+    # Option 2: Keep ElasticNet
+    # meta_model = ElasticNet(...)
     
     return StackingRegressor(
         estimators=base_models,

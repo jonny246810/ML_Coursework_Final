@@ -31,10 +31,10 @@ def make_pipelines(data_config, model_config, categorical_cols, numeric_cols):
             ("preprocess", preprocessor),
             ("model", make_xgb(model_config))
         ]),
-        "stacking": Pipeline([
-            ("preprocess", preprocessor),
-            ("model", make_stacking(model_config))
-        ])
+        #"stacking": Pipeline([
+        #    ("preprocess", preprocessor),
+         #   ("model", make_stacking(model_config))
+        #])
     }
     
     return pipelines

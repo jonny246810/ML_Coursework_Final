@@ -35,7 +35,7 @@ def main():
  
     print("1: Cross-Validation Score Analysis")
 
-    cv_scores = plot_cv_scores(pipelines, X, y, cv=5, save_dir=diagnostics_dir)
+    cv_scores = plot_cv_scores(pipelines, X, y, cv=7, save_dir=diagnostics_dir)
     
     print("2: Learning Curve Analysis")
 
