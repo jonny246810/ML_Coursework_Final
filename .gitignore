@@ -10,6 +10,6 @@ __pycache__/
 .coverage
 coverage.xml
 *.egg
-hyperamater_tune.py
+
 
 .DS_Store
